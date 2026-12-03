@@ -1,0 +1,11 @@
+semente,representacao,ambiente,condicao,episodio,passos,colisoes,cobertura,celulas_visitadas,celulas_livres,pedras,pedras_total,revisitas,energia_final,integridade_final,tedio_final,motivo,recompensa_total,bem_estar_medio,medo,angustia,alegria,tedio,calma,reflexos,deliberacoes,escolhas_marcador,situacoes_conhecidas
+5,ABS,B,ingenuo,1,94,36,71.43,20,28,2,4,37,0,0,40,ENERGIA_ESGOTADA,-2.9000,-2.1953,94,0,0,0,0,2,0,92,42
+5,ABS,B,ingenuo,2,116,39,92.86,26,28,4,4,48,0,0,70,ENERGIA_ESGOTADA,-3.2000,-2.0672,102,0,2,0,12,4,0,112,68
+5,ABS,B,ingenuo,3,108,35,78.57,22,28,3,4,49,0,0,100,ENERGIA_ESGOTADA,-3.5000,-2.1147,94,0,1,0,13,3,0,105,76
+5,ABS,B,ingenuo,4,75,25,50.00,14,28,0,4,37,0,14,40,ENERGIA_ESGOTADA,-2.6900,-2.2943,72,0,0,0,3,0,0,75,77
+5,ABS,B,ingenuo,5,116,29,82.14,23,28,3,4,62,0,4,100,ENERGIA_ESGOTADA,-3.4400,-2.0884,96,0,4,0,16,3,0,113,78
+5,ABS,B,ingenuo,6,99,23,71.43,20,28,2,4,55,0,4,100,ENERGIA_ESGOTADA,-3.4400,-2.2529,97,0,0,0,2,2,0,97,85
+5,ABS,B,ingenuo,7,111,19,78.57,22,28,2,4,69,0,44,100,ENERGIA_ESGOTADA,-2.8400,-2.2866,104,0,0,0,7,2,0,109,86
+5,ABS,B,ingenuo,8,130,14,78.57,22,28,3,4,92,0,100,100,ENERGIA_ESGOTADA,-2.0000,-2.0201,92,22,2,0,14,3,12,115,86
+5,ABS,B,ingenuo,9,127,19,92.86,26,28,3,4,80,0,0,100,ENERGIA_ESGOTADA,-3.5000,-2.0220,105,0,1,10,11,3,6,118,87
+5,ABS,B,ingenuo,10,80,7,100.00,28,28,4,4,42,70,100,30,COBERTURA_COMPLETA,-0.6000,-1.3561,51,0,7,14,8,4,11,65,87

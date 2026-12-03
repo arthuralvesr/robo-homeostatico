@@ -1,0 +1,11 @@
+semente,representacao,ambiente,condicao,episodio,passos,colisoes,cobertura,celulas_visitadas,celulas_livres,pedras,pedras_total,revisitas,energia_final,integridade_final,tedio_final,motivo,recompensa_total,bem_estar_medio,medo,angustia,alegria,tedio,calma,reflexos,deliberacoes,escolhas_marcador,situacoes_conhecidas
+3,EGO,B,ingenuo,1,121,24,92.86,26,28,3,4,69,0,33,100,ENERGIA_ESGOTADA,-3.0050,-2.4412,121,0,0,0,0,3,0,118,23
+3,EGO,B,ingenuo,2,112,25,96.43,27,28,3,4,58,0,51,100,ENERGIA_ESGOTADA,-2.7350,-2.1288,99,0,1,0,12,3,0,109,32
+3,EGO,B,ingenuo,3,63,4,100.00,28,28,4,4,28,72,91,70,COBERTURA_COMPLETA,-1.1150,-0.7713,16,0,4,14,29,4,9,50,33
+3,EGO,B,ingenuo,4,109,7,100.00,28,28,4,4,71,36,66,70,COBERTURA_COMPLETA,-1.8500,-1.3395,44,3,11,15,36,4,10,95,36
+3,EGO,B,ingenuo,5,63,2,100.00,28,28,4,4,30,77,77,70,COBERTURA_COMPLETA,-1.2750,-0.3906,2,0,7,13,41,4,9,50,36
+3,EGO,B,ingenuo,6,87,1,100.00,28,28,4,4,55,55,100,70,COBERTURA_COMPLETA,-1.1500,-0.7412,1,0,9,41,36,4,24,59,38
+3,EGO,B,ingenuo,7,64,1,100.00,28,28,4,4,32,87,100,70,COBERTURA_COMPLETA,-0.8300,-0.5045,1,0,6,23,34,4,17,43,38
+3,EGO,B,ingenuo,8,72,5,100.00,28,28,4,4,36,65,68,70,COBERTURA_COMPLETA,-1.5300,-0.6996,9,0,10,19,34,4,12,56,39
+3,EGO,B,ingenuo,9,55,2,100.00,28,28,4,4,22,87,68,50,COBERTURA_COMPLETA,-1.1100,-0.3287,3,0,6,7,39,4,5,46,39
+3,EGO,B,ingenuo,10,63,4,100.00,28,28,4,4,28,75,76,70,COBERTURA_COMPLETA,-1.3100,-0.7819,21,0,3,14,25,4,9,50,39

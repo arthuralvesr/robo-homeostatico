@@ -1,0 +1,9 @@
+// Ambiente C (teste de generalização) - 6x6
+// '>' = posição inicial voltada ao LESTE (extensão aceita pelo servidor do grupo; 'R' continua valendo NORTE)
+// # = obstáculo  P = pedra  . = livre
+. . # . . P
+P . # . # .
+. . . . # .
+# # . P . .
+. . . # # .
+P . . . > .

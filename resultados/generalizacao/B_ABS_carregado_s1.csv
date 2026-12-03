@@ -1,0 +1,11 @@
+semente,representacao,ambiente,condicao,episodio,passos,colisoes,cobertura,celulas_visitadas,celulas_livres,pedras,pedras_total,revisitas,energia_final,integridade_final,tedio_final,motivo,recompensa_total,bem_estar_medio,medo,angustia,alegria,tedio,calma,reflexos,deliberacoes,escolhas_marcador,situacoes_conhecidas
+1,ABS,B,carregado,1,96,9,25.00,7,28,1,4,80,0,100,100,ENERGIA_ESGOTADA,-2.0000,-2.1207,62,25,0,5,4,1,15,80,90
+1,ABS,B,carregado,2,114,16,53.57,15,28,2,4,82,0,42,100,ENERGIA_ESGOTADA,-2.8700,-2.1021,83,0,4,20,7,2,8,104,98
+1,ABS,B,carregado,3,95,25,60.71,17,28,2,4,52,0,0,70,ENERGIA_ESGOTADA,-3.2000,-1.8475,68,0,6,6,15,2,3,90,102
+1,ABS,B,carregado,4,75,37,50.00,14,28,2,4,23,0,0,100,ENERGIA_ESGOTADA,-3.5000,-2.0069,55,0,1,0,19,2,0,73,102
+1,ABS,B,carregado,5,103,11,57.14,16,28,1,4,76,0,14,100,ENERGIA_ESGOTADA,-3.2900,-1.9142,58,0,5,18,22,1,9,93,107
+1,ABS,B,carregado,6,105,10,60.71,17,28,1,4,78,0,85,40,ENERGIA_ESGOTADA,-1.6250,-1.9838,78,13,2,1,11,1,5,99,107
+1,ABS,B,carregado,7,112,18,67.86,19,28,3,4,73,0,38,100,ENERGIA_ESGOTADA,-2.9300,-2.2490,94,0,1,0,17,3,0,109,113
+1,ABS,B,carregado,8,128,15,89.29,25,28,4,4,85,0,41,100,ENERGIA_ESGOTADA,-2.8850,-1.9446,89,0,6,14,19,4,7,117,114
+1,ABS,B,carregado,9,73,5,100.00,28,28,4,4,37,70,88,0,COBERTURA_COMPLETA,-0.4800,-0.7654,11,0,11,20,31,4,12,57,116
+1,ABS,B,carregado,10,130,9,82.14,23,28,4,4,95,0,100,100,ENERGIA_ESGOTADA,-2.0000,-1.7550,76,25,4,10,15,4,18,108,117

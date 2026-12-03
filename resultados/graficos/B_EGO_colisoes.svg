@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="70" y="28" font-size="17" font-weight="bold" fill="#111">Ambiente B (EGO): colisões, ingênuo x carregado de A</text>
+<line x1="70" x2="700" y1="340.0" y2="340.0" stroke="#e5e7eb"/>
+<text x="64" y="344.0" font-size="11" text-anchor="end" fill="#555">0</text>
+<line x1="70" x2="700" y1="282.0" y2="282.0" stroke="#e5e7eb"/>
+<text x="64" y="286.0" font-size="11" text-anchor="end" fill="#555">10</text>
+<line x1="70" x2="700" y1="224.0" y2="224.0" stroke="#e5e7eb"/>
+<text x="64" y="228.0" font-size="11" text-anchor="end" fill="#555">20</text>
+<line x1="70" x2="700" y1="166.0" y2="166.0" stroke="#e5e7eb"/>
+<text x="64" y="170.0" font-size="11" text-anchor="end" fill="#555">30</text>
+<line x1="70" x2="700" y1="108.0" y2="108.0" stroke="#e5e7eb"/>
+<text x="64" y="112.0" font-size="11" text-anchor="end" fill="#555">40</text>
+<line x1="70" x2="700" y1="50.0" y2="50.0" stroke="#e5e7eb"/>
+<text x="64" y="54.0" font-size="11" text-anchor="end" fill="#555">50</text>
+<text x="70.0" y="358" font-size="11" text-anchor="middle" fill="#555">1</text>
+<text x="140.0" y="358" font-size="11" text-anchor="middle" fill="#555">2</text>
+<text x="280.0" y="358" font-size="11" text-anchor="middle" fill="#555">4</text>
+<text x="420.0" y="358" font-size="11" text-anchor="middle" fill="#555">6</text>
+<text x="560.0" y="358" font-size="11" text-anchor="middle" fill="#555">8</text>
+<text x="700.0" y="358" font-size="11" text-anchor="middle" fill="#555">10</text>
+<line x1="70" x2="700" y1="340" y2="340" stroke="#333"/>
+<line x1="70" x2="70" y1="50" y2="340" stroke="#333"/>
+<text x="385" y="382" font-size="12" text-anchor="middle" fill="#333">episódio</text>
+<text x="16" y="195" font-size="12" text-anchor="middle" fill="#333" transform="rotate(-90 16 195)">colisões</text>
+<polygon points="70.0,103.3 140.0,140.8 210.0,241.2 280.0,286.5 350.0,307.4 420.0,306.9 490.0,318.2 560.0,317.4 630.0,325.7 700.0,316.5 700.0,340.0 630.0,339.2 560.0,338.2 490.0,337.5 420.0,334.8 350.0,328.5 280.0,327.4 210.0,310.0 140.0,221.4 70.0,183.4" fill="#2563eb" fill-opacity="0.12" stroke="none"/>
+<polyline points="70.0,143.4 140.0,181.1 210.0,275.6 280.0,306.9 350.0,318.0 420.0,320.9 490.0,327.8 560.0,327.8 630.0,332.5 700.0,328.4" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+<circle cx="70.0" cy="143.4" r="2.6" fill="#2563eb"/>
+<circle cx="140.0" cy="181.1" r="2.6" fill="#2563eb"/>
+<circle cx="210.0" cy="275.6" r="2.6" fill="#2563eb"/>
+<circle cx="280.0" cy="306.9" r="2.6" fill="#2563eb"/>
+<circle cx="350.0" cy="318.0" r="2.6" fill="#2563eb"/>
+<circle cx="420.0" cy="320.9" r="2.6" fill="#2563eb"/>
+<circle cx="490.0" cy="327.8" r="2.6" fill="#2563eb"/>
+<circle cx="560.0" cy="327.8" r="2.6" fill="#2563eb"/>
+<circle cx="630.0" cy="332.5" r="2.6" fill="#2563eb"/>
+<circle cx="700.0" cy="328.4" r="2.6" fill="#2563eb"/>
+<rect x="490" y="54" width="14" height="4" fill="#2563eb"/>
+<text x="510" y="60" font-size="12" fill="#222">ingênuo</text>
+<polygon points="70.0,316.3 140.0,317.2 210.0,317.8 280.0,325.0 350.0,321.0 420.0,322.9 490.0,320.5 560.0,322.9 630.0,331.7 700.0,325.6 700.0,338.1 630.0,339.0 560.0,333.9 490.0,340.0 420.0,338.5 350.0,338.1 280.0,337.6 210.0,334.4 140.0,336.2 70.0,334.7" fill="#dc2626" fill-opacity="0.12" stroke="none"/>
+<polyline points="70.0,325.5 140.0,326.7 210.0,326.1 280.0,331.3 350.0,329.6 420.0,330.7 490.0,331.9 560.0,328.4 630.0,335.4 700.0,331.9" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+<circle cx="70.0" cy="325.5" r="2.6" fill="#dc2626"/>
+<circle cx="140.0" cy="326.7" r="2.6" fill="#dc2626"/>
+<circle cx="210.0" cy="326.1" r="2.6" fill="#dc2626"/>
+<circle cx="280.0" cy="331.3" r="2.6" fill="#dc2626"/>
+<circle cx="350.0" cy="329.6" r="2.6" fill="#dc2626"/>
+<circle cx="420.0" cy="330.7" r="2.6" fill="#dc2626"/>
+<circle cx="490.0" cy="331.9" r="2.6" fill="#dc2626"/>
+<circle cx="560.0" cy="328.4" r="2.6" fill="#dc2626"/>
+<circle cx="630.0" cy="335.4" r="2.6" fill="#dc2626"/>
+<circle cx="700.0" cy="331.9" r="2.6" fill="#dc2626"/>
+<rect x="490" y="72" width="14" height="4" fill="#dc2626"/>
+<text x="510" y="78" font-size="12" fill="#222">carregado de A</text>
+<text x="70" y="42" font-size="10" fill="#777">linha: média entre sementes; faixa: ±1 desvio-padrão</text>
+</svg>

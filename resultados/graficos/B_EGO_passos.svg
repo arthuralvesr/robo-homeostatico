@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="70" y="28" font-size="17" font-weight="bold" fill="#111">Ambiente B (EGO): passos, ingênuo x carregado de A</text>
+<line x1="70" x2="700" y1="340.0" y2="340.0" stroke="#e5e7eb"/>
+<text x="64" y="344.0" font-size="11" text-anchor="end" fill="#555">0</text>
+<line x1="70" x2="700" y1="243.3" y2="243.3" stroke="#e5e7eb"/>
+<text x="64" y="247.3" font-size="11" text-anchor="end" fill="#555">50</text>
+<line x1="70" x2="700" y1="146.7" y2="146.7" stroke="#e5e7eb"/>
+<text x="64" y="150.7" font-size="11" text-anchor="end" fill="#555">100</text>
+<line x1="70" x2="700" y1="50.0" y2="50.0" stroke="#e5e7eb"/>
+<text x="64" y="54.0" font-size="11" text-anchor="end" fill="#555">150</text>
+<text x="70.0" y="358" font-size="11" text-anchor="middle" fill="#555">1</text>
+<text x="140.0" y="358" font-size="11" text-anchor="middle" fill="#555">2</text>
+<text x="280.0" y="358" font-size="11" text-anchor="middle" fill="#555">4</text>
+<text x="420.0" y="358" font-size="11" text-anchor="middle" fill="#555">6</text>
+<text x="560.0" y="358" font-size="11" text-anchor="middle" fill="#555">8</text>
+<text x="700.0" y="358" font-size="11" text-anchor="middle" fill="#555">10</text>
+<line x1="70" x2="700" y1="340" y2="340" stroke="#333"/>
+<line x1="70" x2="70" y1="50" y2="340" stroke="#333"/>
+<text x="385" y="382" font-size="12" text-anchor="middle" fill="#333">episódio</text>
+<text x="16" y="195" font-size="12" text-anchor="middle" fill="#333" transform="rotate(-90 16 195)">passos</text>
+<polygon points="70.0,125.3 140.0,96.7 210.0,99.3 280.0,144.9 350.0,154.7 420.0,183.0 490.0,198.6 560.0,200.6 630.0,202.1 700.0,205.9 700.0,246.4 630.0,232.0 560.0,234.6 490.0,235.8 420.0,246.1 350.0,238.8 280.0,206.8 210.0,175.5 140.0,153.3 70.0,180.8" fill="#2563eb" fill-opacity="0.12" stroke="none"/>
+<polyline points="70.0,153.0 140.0,125.0 210.0,137.4 280.0,175.9 350.0,196.7 420.0,214.5 490.0,217.2 560.0,217.6 630.0,217.0 700.0,226.1" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+<circle cx="70.0" cy="153.0" r="2.6" fill="#2563eb"/>
+<circle cx="140.0" cy="125.0" r="2.6" fill="#2563eb"/>
+<circle cx="210.0" cy="137.4" r="2.6" fill="#2563eb"/>
+<circle cx="280.0" cy="175.9" r="2.6" fill="#2563eb"/>
+<circle cx="350.0" cy="196.7" r="2.6" fill="#2563eb"/>
+<circle cx="420.0" cy="214.5" r="2.6" fill="#2563eb"/>
+<circle cx="490.0" cy="217.2" r="2.6" fill="#2563eb"/>
+<circle cx="560.0" cy="217.6" r="2.6" fill="#2563eb"/>
+<circle cx="630.0" cy="217.0" r="2.6" fill="#2563eb"/>
+<circle cx="700.0" cy="226.1" r="2.6" fill="#2563eb"/>
+<rect x="490" y="54" width="14" height="4" fill="#2563eb"/>
+<text x="510" y="60" font-size="12" fill="#222">ingênuo</text>
+<polygon points="70.0,208.4 140.0,210.6 210.0,205.7 280.0,202.9 350.0,160.8 420.0,216.0 490.0,212.4 560.0,199.6 630.0,216.1 700.0,215.8 700.0,244.2 630.0,245.8 560.0,230.6 490.0,249.1 420.0,235.8 350.0,252.4 280.0,239.7 210.0,237.7 140.0,234.7 70.0,225.6" fill="#dc2626" fill-opacity="0.12" stroke="none"/>
+<polyline points="70.0,217.0 140.0,222.6 210.0,221.7 280.0,221.3 350.0,206.6 420.0,225.9 490.0,230.8 560.0,215.1 630.0,231.0 700.0,230.0" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+<circle cx="70.0" cy="217.0" r="2.6" fill="#dc2626"/>
+<circle cx="140.0" cy="222.6" r="2.6" fill="#dc2626"/>
+<circle cx="210.0" cy="221.7" r="2.6" fill="#dc2626"/>
+<circle cx="280.0" cy="221.3" r="2.6" fill="#dc2626"/>
+<circle cx="350.0" cy="206.6" r="2.6" fill="#dc2626"/>
+<circle cx="420.0" cy="225.9" r="2.6" fill="#dc2626"/>
+<circle cx="490.0" cy="230.8" r="2.6" fill="#dc2626"/>
+<circle cx="560.0" cy="215.1" r="2.6" fill="#dc2626"/>
+<circle cx="630.0" cy="231.0" r="2.6" fill="#dc2626"/>
+<circle cx="700.0" cy="230.0" r="2.6" fill="#dc2626"/>
+<rect x="490" y="72" width="14" height="4" fill="#dc2626"/>
+<text x="510" y="78" font-size="12" fill="#222">carregado de A</text>
+<text x="70" y="42" font-size="10" fill="#777">linha: média entre sementes; faixa: ±1 desvio-padrão</text>
+</svg>

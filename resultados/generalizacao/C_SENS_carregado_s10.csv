@@ -1,0 +1,11 @@
+semente,representacao,ambiente,condicao,episodio,passos,colisoes,cobertura,celulas_visitadas,celulas_livres,pedras,pedras_total,revisitas,energia_final,integridade_final,tedio_final,motivo,recompensa_total,bem_estar_medio,medo,angustia,alegria,tedio,calma,reflexos,deliberacoes,escolhas_marcador,situacoes_conhecidas
+10,SENS,C,carregado,1,78,0,100.00,28,28,4,4,47,67,100,60,COBERTURA_COMPLETA,-0.9300,-0.5821,0,0,13,29,36,4,19,55,10
+10,SENS,C,carregado,2,87,3,100.00,28,28,4,4,53,62,89,60,COBERTURA_COMPLETA,-1.1450,-0.8265,5,0,12,32,38,4,17,66,10
+10,SENS,C,carregado,3,85,2,100.00,28,28,4,4,52,72,100,0,COBERTURA_COMPLETA,-0.2800,-0.6427,2,0,16,28,39,4,16,65,10
+10,SENS,C,carregado,4,53,0,100.00,28,28,4,4,22,98,100,0,COBERTURA_COMPLETA,-0.0200,-0.2751,0,0,7,7,39,4,3,46,10
+10,SENS,C,carregado,5,67,1,100.00,28,28,4,4,35,85,100,0,COBERTURA_COMPLETA,-0.1500,-0.4726,1,0,10,17,39,4,8,55,10
+10,SENS,C,carregado,6,61,0,100.00,28,28,4,4,30,97,100,0,COBERTURA_COMPLETA,-0.0300,-0.4498,0,0,6,18,37,4,9,48,10
+10,SENS,C,carregado,7,63,0,100.00,28,28,4,4,32,87,100,0,COBERTURA_COMPLETA,-0.1300,-0.3643,0,0,10,14,39,4,8,51,10
+10,SENS,C,carregado,8,96,6,100.00,28,28,4,4,59,50,90,0,COBERTURA_COMPLETA,-0.6500,-1.2009,18,0,13,38,27,4,19,73,10
+10,SENS,C,carregado,9,73,1,100.00,28,28,4,4,41,86,89,0,COBERTURA_COMPLETA,-0.3050,-0.5541,1,0,14,29,29,4,16,53,10
+10,SENS,C,carregado,10,118,2,100.00,28,28,4,4,85,40,100,60,COBERTURA_COMPLETA,-1.2000,-1.0098,2,0,22,62,32,4,31,83,10
