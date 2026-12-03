@@ -87,8 +87,8 @@ O robô não depende de nada do servidor do grupo: basta apontar para o host do 
 
 ```bash
 java -cp bin memoria.ServidorMemoria --dir dados_memoria          # contém os marcadores do treino
-java -cp bin robo.Robo --host <IP_PROFESSOR> --ambiente Ambiente --id <grupo>_ingenuo --episodios 1 --semente 1 --csv resultados/lab_ingenuo.csv
-java -cp bin robo.Robo --host <IP_PROFESSOR> --ambiente Ambiente --id <grupo>_treinado --episodios 1 --semente 1 --carregar A_EGO_s1 --memoria-host localhost --csv resultados/lab_carregado.csv
+java -cp bin robo.Robo --host <IP_PROFESSOR> --ambiente Ambiente --id robo_ingenuo --episodios 1 --semente 1 --csv resultados/lab_ingenuo.csv
+java -cp bin robo.Robo --host <IP_PROFESSOR> --ambiente Ambiente --id robo_treinado --episodios 1 --semente 1 --carregar A_EGO_s1 --memoria-host localhost --csv resultados/lab_carregado.csv
 ```
 
 ## Parâmetros
